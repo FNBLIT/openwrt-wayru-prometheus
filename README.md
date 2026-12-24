@@ -1,5 +1,7 @@
 # OpenWrt LuCi Install on a repurposed Wayru Prometheus (COMFAST CF-WA933)
 Sourced from guide: https://wiki.nycmesh.net/books/3-hardware-firmware/page/comfast-cf-wa933-wayru-wifi-6-access-point
+***I am not affiliated with the NYC mesh project and they aren't at fault if this breaks your router***
+
 
 These scripts will install LuCi (GUI interface for OpenWRT) to a connected AP (AFTER re-flashing the firmware according to the guide) and then prompt for a New Root  for the router.
 
